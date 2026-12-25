@@ -7,6 +7,12 @@ An interactive Power BI dashboard for exploring e-commerce sales data.
 ## 📷 Dashboard Preview
 ![Dashboard](dashboard.png)
 
+### 🌍 Market Analysis
+![Market](market.png)
+
+### 🛍️ Product & Customers
+![Products and Customers](products.png)
+
 ## 🛠️ Tools Used
 - Power BI
 
