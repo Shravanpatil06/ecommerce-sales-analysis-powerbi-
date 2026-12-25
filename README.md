@@ -23,4 +23,3 @@ An interactive Power BI dashboard for exploring e-commerce sales data.
 ## ▶️ How to View
 Download the `.pbix` file and open it in Power BI Desktop.
 
-https://github.com/Shravanpatil06/ecommerce-sales-analysis-powerbi-/upload/main
